@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">FormInputExample</string>
+    <string name="name_label">Name:</string>
+    <string name="phone_label">Phone:</string>
+    <string name="email_label">Email:</string>
+    <string name="work_status_label">Work status:</string>
+    <string name="employed">Employed</string>
+    <string name="unemployed">Unemployed</string>
+    <string name="student">Student</string>
+    <string name="agree_terms">Do you agree to the terms and conditions?</string>
+    <string name="save">SAVE</string>
+</resources>

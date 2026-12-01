@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">TimeCalc</string>
+    <string name="app_title">Time Calculator</string>
+    <string name="start_time">Start time (24-hour)</string>
+    <string name="end_time">End time (24-hour)</string>
+    <string name="hint_hours">HH</string>
+    <string name="hint_minutes">MM</string>
+    <string name="colon">:</string>
+    <string name="calculate">Calculate</string>
+    <string name="clear">Clear</string>
+
+    <plurals name="result_minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+
+    <string name="error_empty">Please fill in this field</string>
+    <string name="error_not_a_number">Digits only, please (0-9)</string>
+    <string name="error_hour_range">Hours must be between 0 and 23</string>
+    <string name="error_minute_range">Minutes must be between 0 and 59</string>
+    <string name="error_end_before_start">End time must not be earlier than start time</string>
+</resources>

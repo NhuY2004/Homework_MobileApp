@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">FormInputExample</string>
+    <string name="name_label">Name:</string>
+    <string name="phone_label">Phone:</string>
+    <string name="email_label">Email:</string>
+    <string name="work_status_label">Work status:</string>
+    <string name="employed">Employed</string>
+    <string name="unemployed">Unemployed</string>
+    <string name="student">Student</string>
+    <string name="agree_terms">Do you agree to the terms and conditions?</string>
+    <string name="save">SAVE</string>
+<string name="next">Next</string>
+<string name="agree">I agree to the terms and conditions</string>
+<string name="err_name">Please enter your name</string>
+<string name="err_agree">You must accept the terms before continuing</string>
+<string name="select_country">Select country</string>
+<string name="pick_date">Pick date of birth</string>
+<string name="dob_not_set">Date of birth: not selected</string>
+<string name="submit">Submit</string>
+<string name="menu_reset">Reset</string>
+<string name="menu_about">About</string>
+<string name="menu_exit">Exit</string>
+
+<string-array name="countries">
+<item>Select country</item>
+<item>Vietnam</item>
+<item>United Kingdom</item>
+<item>United States</item>
+<item>Japan</item>
+<item>Australia</item>
+</string-array>
+</resources>

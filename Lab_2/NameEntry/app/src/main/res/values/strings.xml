@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">NameEntry</string>
+    <string name="enter_name_label">Enter your name</string>
+    <string name="name_hint">Your name</string>
+    <string name="ok_button">OK</string>
+    <string name="dont_press_button">Don\'t press me</string>
+    <string name="greeting">Hello, %1$s!</string>
+    <string name="error_empty_name">Please enter a name</string>
+    <string name="told_you">I told you not to press me!</string>
+</resources>
